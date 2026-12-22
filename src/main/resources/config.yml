@@ -1,0 +1,70 @@
+# Colours look like <gray>, <white>, <bold> or <#9ca3af>
+prefix: "<dark_gray>[</dark_gray><white>Chat</white><dark_gray>]</dark_gray>"
+
+# How chat messages look. Players use the first format they have playerchat.format.<name> for,
+# going from the top down, so put the highest ranks first. Everyone else uses default.
+# You can use: <prefix> <suffix> (ranks from Vault, like LuckPerms) <player> <world> <message>
+formats:
+  admin: "<prefix><red><player></red><suffix> <dark_gray>»</dark_gray> <white><message></white>"
+  staff: "<prefix><aqua><player></aqua><suffix> <dark_gray>»</dark_gray> <white><message></white>"
+  default: "<prefix><white><player></white><suffix> <dark_gray>»</dark_gray> <gray><message></gray>"
+
+# Saying a player's name (or @name) highlights it and plays a sound for them
+mentions:
+  enabled: true
+  format: "<yellow>@<name></yellow>"
+  sound: "entity.experience_orb.pickup"
+
+# Typing [item] in chat shows what you're holding, hover to see it
+item-in-chat: true
+
+anti-spam:
+  # Seconds a player has to wait between messages, 0 to turn off
+  seconds-between-messages: 1.0
+  # Stop the same message being sent again within this many seconds, 0 to turn off
+  block-repeats-for-seconds: 30
+
+filter:
+  # Whole words to hide, they show as ****. Not case sensitive.
+  words: []
+  replace-with: "*"
+  # Messages with more than this many percent capitals are made lower case, 0 to turn off
+  caps-percent: 70
+  # Only check capitals in messages with at least this many letters
+  caps-min-letters: 8
+  # Filter private messages too
+  private-messages: true
+
+# Leave any of these empty ("") for no message. You can use: <player> <count>
+join-message: "<dark_gray>[</dark_gray><green>+</green><dark_gray>]</dark_gray> <gray><player></gray>"
+first-join-message: "<light_purple>Welcome <white><player></white> to the server! They're player number <white>#<count></white>.</light_purple>"
+quit-message: "<dark_gray>[</dark_gray><red>-</red><dark_gray>]</dark_gray> <gray><player></gray>"
+
+# You can use: <player> <message> <usage> <players> <from> <to>
+messages:
+  msg-to: "<dark_gray>[</dark_gray><light_purple>You</light_purple> <dark_gray>→</dark_gray> <white><player></white><dark_gray>]</dark_gray> <gray><message></gray>"
+  msg-from: "<dark_gray>[</dark_gray><white><player></white> <dark_gray>→</dark_gray> <light_purple>You</light_purple><dark_gray>]</dark_gray> <gray><message></gray>"
+  spy: "<dark_gray>[Spy] <from> → <to>: <message></dark_gray>"
+  mentioned-you: "<yellow><player></yellow> <gray>mentioned you in chat</gray>"
+  no-reply: "There's no one to reply to."
+  not-online: "<white><player></white> isn't online."
+  not-yourself: "You can't do that to yourself."
+  ignoring-you: "<white><player></white> isn't taking messages from you."
+  you-ignore: "You're ignoring <white><player></white>. Use /ignore <player> to stop."
+  ignored: "You're now ignoring <white><player></white>. You won't see their chat or messages."
+  unignored: "You've stopped ignoring <white><player></white>."
+  cant-ignore: "You can't ignore <white><player></white>."
+  ignore-none: "You aren't ignoring anyone."
+  ignore-list: "You're ignoring: <white><players></white>"
+  spy-on: "Social spy is <green>on</green>."
+  spy-off: "Social spy is <red>off</red>."
+  chat-locked: "Chat is locked right now."
+  slow-down: "Slow down a little."
+  no-repeats: "You just said that."
+  chat-cleared: "Chat was cleared by <white><player></white>."
+  locked-by: "Chat was <red>locked</red> by <white><player></white>."
+  unlocked-by: "Chat was <green>unlocked</green> by <white><player></white>."
+  usage: "Use <white><usage></white>"
+  no-permission: "You can't use that."
+  players-only: "Only players can do that."
+  reloaded: "Config reloaded."

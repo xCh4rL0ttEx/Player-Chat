@@ -1,0 +1,58 @@
+name: PlayerChat
+prefix: Chat
+version: "${version}"
+main: info.xcharlottex.playerchat.PlayerChat
+api-version: "26.3"
+author: xCh4rL0ttEx
+website: https://xcharlottex.info
+description: Chat formats with ranks, mentions, private messages, filters and more
+softdepend: [Vault, LuckPerms]
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:${kotlin}
+commands:
+  msg:
+    description: Send a private message
+    usage: /msg <player> <message>
+    aliases: [tell, w, whisper, m, pm, dm]
+    permission: playerchat.msg
+  reply:
+    description: Reply to your last private message
+    usage: /reply <message>
+    aliases: [r]
+    permission: playerchat.msg
+  ignore:
+    description: Ignore or stop ignoring a player, or list who you ignore
+    usage: /ignore <player|list>
+    aliases: [unignore, block]
+    permission: playerchat.ignore
+  socialspy:
+    description: See other players' private messages
+    usage: /socialspy
+    aliases: [spy]
+    permission: playerchat.socialspy
+  chat:
+    description: Clear or lock chat, or reload the config
+    usage: /chat <clear|lock|reload>
+    permission: playerchat.admin
+permissions:
+  playerchat.msg:
+    description: Send private messages and reply
+    default: true
+  playerchat.ignore:
+    description: Ignore other players
+    default: true
+  playerchat.color:
+    description: Use colours and styles like <red> or <bold> in chat
+    default: op
+  playerchat.socialspy:
+    description: See other players' private messages with /socialspy
+    default: op
+  playerchat.admin:
+    description: Clear chat, lock chat and reload with /chat
+    default: op
+  playerchat.bypass:
+    description: Skip the filter, slow mode, chat lock and chat clear
+    default: op
+  playerchat.ignore.exempt:
+    description: Can't be ignored, for staff
+    default: op
