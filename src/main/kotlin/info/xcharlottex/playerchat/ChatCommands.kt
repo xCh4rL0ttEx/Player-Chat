@@ -101,7 +101,7 @@ internal class ChatCommands(private val plugin: PlayerChat) : TabExecutor {
         if (!sender.hasPermission("playerchat.admin")) return run { plugin.tell(sender, msg("no-permission")) }
         when (args.getOrNull(0)?.lowercase()) {
             "clear" -> {
-                val blank = Component.text().apply { repeat(100) { append(Component.newline()) } }.build()
+                val blank = Component.text("\n".repeat(100))
                 for (player in Bukkit.getOnlinePlayers()) {
                     if (!player.hasPermission("playerchat.bypass")) player.sendMessage(blank)
                 }
